@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out/
+build/
+coverage/
+.vscode-test/
+.DS_Store
+*.log
+*.tmp
